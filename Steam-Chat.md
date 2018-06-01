@@ -1,4 +1,4 @@
-Interact with the Steam Web Chat. 
+Component for interactions with the Steam Web Chat.
 
 
 ## Parameters
