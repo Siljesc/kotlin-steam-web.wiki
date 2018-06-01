@@ -65,7 +65,7 @@ chat.listen(ChatMessageEvent::class.java).subscribe({
 
 
 
-## chatEvents
+## Events
 
 ### ChatMessageEvent(sender, message)
 
